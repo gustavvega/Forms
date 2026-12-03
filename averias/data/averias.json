@@ -964,5 +964,19 @@
     "MensajeError": "Lo botones del Gantry se apagan y la UPS Huele a quemado, no deja bajar la mesa ",
     "Modalidad": "TAC",
     "TipoIncidente": "[\"🩻 No permite realizar el estudio\"]"
+  },
+  {
+    "AV": "AV-2026-12-0071",
+    "Activo": "1345401",
+    "Descripcion": "Movimientos mecánicos bloqueados.",
+    "Equipo": "Sala 1 - Ysio Max",
+    "EstadoEquipo": "🔴 Fuera de servicio",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46359",
+    "Hora": "hora6:30am",
+    "Lugar": "Torre Este",
+    "MensajeError": "Colisión con paciente.",
+    "Modalidad": "Convencional",
+    "TipoIncidente": "[\"⚙️ Movimiento mecánico\",\"🔌 Encendido o alimentación eléctrica\"]"
   }
 ]
