@@ -978,5 +978,19 @@
     "MensajeError": "Colisión con paciente.",
     "Modalidad": "Convencional",
     "TipoIncidente": "[\"⚙️ Movimiento mecánico\",\"🔌 Encendido o alimentación eléctrica\"]"
+  },
+  {
+    "AV": "AV-2026-12-0072",
+    "Activo": "1345644",
+    "Descripcion": "Pedal para bajar mesa del lado derecho no funciona ",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46360",
+    "Hora": "hora5:20am",
+    "Lugar": "Torre Este",
+    "MensajeError": "",
+    "Modalidad": "TAC",
+    "TipoIncidente": "[\"⚙️ Movimiento mecánico\"]"
   }
 ]
