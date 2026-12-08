@@ -971,7 +971,7 @@
     "Descripcion": "Movimientos mecánicos bloqueados.",
     "Equipo": "Sala 1 - Ysio Max",
     "EstadoEquipo": "🔴 Fuera de servicio",
-    "EstadoGestion": "Enviado a Administración",
+    "EstadoGestion": "En atención",
     "Fecha": "46359",
     "Hora": "hora6:30am",
     "Lugar": "Torre Este",
@@ -1062,5 +1062,19 @@
     "MensajeError": "",
     "Modalidad": "Convencional",
     "TipoIncidente": "Instalación de tubo Rx y MP"
+  },
+  {
+    "AV": "AV-2026-12-0078",
+    "Activo": "1345644",
+    "Descripcion": "",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Cerrado",
+    "Fecha": "46353",
+    "Hora": "",
+    "Lugar": "Torre Este",
+    "MensajeError": "",
+    "Modalidad": "TAC",
+    "TipoIncidente": ""
   }
 ]
