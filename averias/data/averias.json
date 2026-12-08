@@ -1027,7 +1027,7 @@
     "Descripcion": "El Gantry se apaga durante la prueba general. Es necesario a pagar el equipo completamente y volverlo a encender para arrancar el equipo. Equipo vuelve a funcionar, se realiza prueba general y calibración. ",
     "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
     "EstadoEquipo": "🟢 Operativo",
-    "EstadoGestion": "Enviado a Administración",
+    "EstadoGestion": "Cerrado",
     "Fecha": "46360",
     "Hora": "hora5:45am ",
     "Lugar": "Torre Este",
@@ -1048,5 +1048,19 @@
     "MensajeError": "",
     "Modalidad": "Arcos en C móviles",
     "TipoIncidente": "[\"⚙️ Movimiento mecánico\"]"
+  },
+  {
+    "AV": "AV-2026-12-0077",
+    "Activo": "1356937",
+    "Descripcion": "Instalación tubo RX \nPreventivo ",
+    "Equipo": "Emergencias - Multitom Rax",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Cerrado",
+    "Fecha": "46350",
+    "Hora": "7",
+    "Lugar": "Torre Sur ",
+    "MensajeError": "",
+    "Modalidad": "Convencional",
+    "TipoIncidente": "Instalación de tubo Rx y MP"
   }
 ]
