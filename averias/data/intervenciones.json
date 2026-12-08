@@ -1134,5 +1134,37 @@
     "RequiereRepuestos": "Sí",
     "TipoMantenimiento": "Instalación de tubo Rx y MP",
     "TrabajoRealizado": "Instalación tubo RX \nPreventivo "
+  },
+  {
+    "AV": "AV-2026-12-0071",
+    "DuracionHoras": "2.5",
+    "Empresa": "Siemens",
+    "Equipo": "Sala 1 - Ysio Max",
+    "EstadoFinalEquipo": "🔴 Fuera de servicio",
+    "FechaIntervencion": "46359",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "Convencional",
+    "Observaciones": "",
+    "RepuestosRequeridos": "Materiales: 07046787 y el 08687712 que seria el motor vertical y el\nencoder.",
+    "RequiereNuevaIntervencion": "Sí",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Correctivo",
+    "TrabajoRealizado": "Se realiza visita correctiva, en la cual se encuentra problemas de movimiento automatico\ndel motor vertical en el tubo de rayos x. En este caso se encuentra que el motor presenta\nun desgaste en su rotacion por lo cual pierde el valor de posicion del encoder. En este\ncaso se solicitara los materiales:07046787 y el 08687712 que seria el motor vertical y el\nencoder. El equipo quedara fuera de servicio a la espera de repuestos."
+  },
+  {
+    "AV": "AV-2026-12-0078",
+    "DuracionHoras": "6",
+    "Empresa": "Siemens",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoFinalEquipo": "🟢 Operativo",
+    "FechaIntervencion": "46353",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "TAC",
+    "Observaciones": "El equipo funciona correctamente",
+    "RepuestosRequeridos": "Paquete baterías UPS - 1 unidad\nControl Box -1 unidad\nPedal de control mesa - 1 unidad\ntubo de RX para mes de enero/febrero - 1 unidad",
+    "RequiereNuevaIntervencion": "No",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Preventivo",
+    "TrabajoRealizado": "Se realiza visita por mantenimiento preventivo.\nSe hace revisión de movimientos de la mesa y del gantry. Se hace reemplazo de los filtros\nde aire del detector y del gantry. Se revisa estado de los carbones de datos y de\npotencia.\nSe hace limpieza de las computadoras y de la UPS, las baterías de la UPS ya tienen más de 4 años por lo que se recomienda el cambio de las mismas, se cotizaran.\nSe recomienda el cambio preventivo de la consola de control del gantry y uno de los\npedales de la mesa que está quebrado.\nEl equipo reporta 581501 scan/segundos y hace 3 meses reportaba 194769 scan segundos. Por\nlo que si promediamos el uso del equipo a mediados de enero se estaría cumpliendo los scan\nsegundos de duración del tubo anterior.\nEl equipo da un error esporádico solo al iniciar por error de la tarjeta D400 que ya fue\ncotizada, por lo que se tiene que apagar y encender el gantry hasta que ya levanta\ncorrectamente.\nSe hacen pruebas de control de calidad.\nEl equipo funciona correctamente."
   }
 ]
