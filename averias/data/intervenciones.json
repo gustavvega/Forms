@@ -1102,5 +1102,37 @@
     "RequiereRepuestos": "Sí",
     "TipoMantenimiento": "Preventivo",
     "TrabajoRealizado": "Se realizan labores de mantenimiento preventivo.\nSe hacen revisión de movimientos del sistema, se hace Home position, End position,\nReference room y centering.\nSe hace calibración del detector ya que estaba apareciendo una línea en el detector, misma\nque se estaba dando seguimiento antes de que se dañara el tubo de RX. Se calibra el detector eliminando la línea, pero ya es un problema que va a volver aparecer con el\ntiempo por lo que se recomienda el reemplazo preventivo del detector.\nTambien se recomienda el cambio preventivo del control del bucky de pared, ya que uno de\nlos botones se está quedando pegado.\nEl equipo se encuentra operando correctamente."
+  },
+  {
+    "AV": "AV-2026-12-0075",
+    "DuracionHoras": "1.5",
+    "Empresa": "Siemens",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoFinalEquipo": "🟢 Operativo",
+    "FechaIntervencion": "46363",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "TAC",
+    "Observaciones": "El equipo queda funcionando correctamente.",
+    "RepuestosRequeridos": "Filtro de aire DMS y switch del pedal de control.",
+    "RequiereNuevaIntervencion": "No",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Correctivo",
+    "TrabajoRealizado": "Se realiza visita al cliente, durante la visita se encuentra error de calentamiento del\nDMS. Se recuerda que el filtro de aire del DMS ya fue cotizado y debe ser sustituido.\nAdemás el equipo esta muy lento, (el software), se le indica al cliente el proceso que debe realizar para limpiar el software y solucionar el problema, se le indica que si el problema continua se debe coordinar para una re instalación del software."
+  },
+  {
+    "AV": "AV-2026-12-0077",
+    "DuracionHoras": "7",
+    "Empresa": "Siemens",
+    "Equipo": "Emergencias - Multitom Rax",
+    "EstadoFinalEquipo": "🟢 Operativo",
+    "FechaIntervencion": "46350",
+    "LugarIntervencion": "Torre Sur ",
+    "Modalidad": "Convencional",
+    "Observaciones": "Se realizan los ajustes y pruebas de funcionamiento \nEquipo funciona bien ",
+    "RepuestosRequeridos": "1 tubo Rx optitop ",
+    "RequiereNuevaIntervencion": "No",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Instalación de tubo Rx y MP",
+    "TrabajoRealizado": "Instalación tubo RX \nPreventivo "
   }
 ]
