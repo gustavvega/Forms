@@ -1076,5 +1076,19 @@
     "MensajeError": "",
     "Modalidad": "TAC",
     "TipoIncidente": ""
+  },
+  {
+    "AV": "AV-2026-12-0079",
+    "Activo": "1344923",
+    "Descripcion": "Al colocar la mesa de magnificacion no la reconoce ",
+    "Equipo": "Mamógrafo 1 - Mammomat Inspiration",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46365",
+    "Hora": "hora8 25",
+    "Lugar": "Torre Este",
+    "MensajeError": "La mesa no es adecuada para la adquisicion",
+    "Modalidad": "Mamografía",
+    "TipoIncidente": "[\"🩻 No permite realizar el estudio\"]"
   }
 ]
