@@ -1166,5 +1166,21 @@
     "RequiereRepuestos": "Sí",
     "TipoMantenimiento": "Preventivo",
     "TrabajoRealizado": "Se realiza visita por mantenimiento preventivo.\nSe hace revisión de movimientos de la mesa y del gantry. Se hace reemplazo de los filtros\nde aire del detector y del gantry. Se revisa estado de los carbones de datos y de\npotencia.\nSe hace limpieza de las computadoras y de la UPS, las baterías de la UPS ya tienen más de 4 años por lo que se recomienda el cambio de las mismas, se cotizaran.\nSe recomienda el cambio preventivo de la consola de control del gantry y uno de los\npedales de la mesa que está quebrado.\nEl equipo reporta 581501 scan/segundos y hace 3 meses reportaba 194769 scan segundos. Por\nlo que si promediamos el uso del equipo a mediados de enero se estaría cumpliendo los scan\nsegundos de duración del tubo anterior.\nEl equipo da un error esporádico solo al iniciar por error de la tarjeta D400 que ya fue\ncotizada, por lo que se tiene que apagar y encender el gantry hasta que ya levanta\ncorrectamente.\nSe hacen pruebas de control de calidad.\nEl equipo funciona correctamente."
+  },
+  {
+    "AV": "AV-2026-12-0079",
+    "DuracionHoras": "1.5",
+    "Empresa": "Siemens",
+    "Equipo": "Mamógrafo 1 - Mammomat Inspiration",
+    "EstadoFinalEquipo": "🟢 Operativo",
+    "FechaIntervencion": "46365",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "Mamografía",
+    "Observaciones": "El equipo se encuentra operativo",
+    "RepuestosRequeridos": "Sensor magnético de mesa de magnificación - 1 unidad\nCable de unidad de biopsia - 1 unidad",
+    "RequiereNuevaIntervencion": "No",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Correctivo",
+    "TrabajoRealizado": "Se realiza visita en sitio para revisión del sistema. Se hace ajuste de los soportes de la\nmesa de magnificación y se mejora el acople haciendo el cambio al foco fino. Se recomienda\nel cambio del sensor magnético que reconoce cuando se instala la mesa, se cotizará.\nEn la visita se observa que el cable de conexión del módulo de biopsia se encuentra roto\nel cobertor exterior por lo que se debe cambiar el mismo, también se cotizará para cambio preventivo.\nEl equipo funciona correctamente."
   }
 ]
