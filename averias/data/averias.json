@@ -1090,5 +1090,19 @@
     "MensajeError": "La mesa no es adecuada para la adquisicion",
     "Modalidad": "Mamografía",
     "TipoIncidente": "[\"🩻 No permite realizar el estudio\"]"
+  },
+  {
+    "AV": "AV-2026-12-0080",
+    "Activo": "1345389",
+    "Descripcion": "El tubo emite un sonido fuerte sonido. Como si estuviera forzado y aún más cuando esta dando fluroscopia continua. Al inicio de la jornada no emitía ese sonido pero después de realizar un estudio a un paciente obeso empezó a sonar \"forzado\"",
+    "Equipo": "Fluoroscopia - Luminos DRF Max",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46367",
+    "Hora": "hora10am",
+    "Lugar": "Torre Este",
+    "MensajeError": "",
+    "Modalidad": "Fluoroscopia",
+    "TipoIncidente": "[\"❓ Otro\"]"
   }
 ]
