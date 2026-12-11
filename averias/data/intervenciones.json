@@ -1182,5 +1182,21 @@
     "RequiereRepuestos": "Sí",
     "TipoMantenimiento": "Correctivo",
     "TrabajoRealizado": "Se realiza visita en sitio para revisión del sistema. Se hace ajuste de los soportes de la\nmesa de magnificación y se mejora el acople haciendo el cambio al foco fino. Se recomienda\nel cambio del sensor magnético que reconoce cuando se instala la mesa, se cotizará.\nEn la visita se observa que el cable de conexión del módulo de biopsia se encuentra roto\nel cobertor exterior por lo que se debe cambiar el mismo, también se cotizará para cambio preventivo.\nEl equipo funciona correctamente."
+  },
+  {
+    "AV": "AV-2026-12-0080",
+    "DuracionHoras": "2",
+    "Empresa": "Siemens",
+    "Equipo": "Fluoroscopia - Luminos DRF Max",
+    "EstadoFinalEquipo": "🟡 Operativo con observaciones",
+    "FechaIntervencion": "46367",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "Fluoroscopia",
+    "Observaciones": "",
+    "RepuestosRequeridos": "Material: 03345209. ",
+    "RequiereNuevaIntervencion": "Sí",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Correctivo",
+    "TrabajoRealizado": "Se realiza visita correctiva, en la cual se indica que el tubo presento un sonido fuerte\ncuando se realizo un paciente muy grueso. En el momento de la revision no se presenta un\nsonido fuerte. Se realiza el ajuste de tarjeta inversora y tubo de rayos x las cuales\nfueron superadas satisfactoriamente. Se observa que el tubo cuenta con cuenta con 45137\ncargas en foco fino y 18885 cargas en foco grueso. En este caso se intentara la solicitud del tubo por garantia por lo cual se solicitara el material: 03345209. Equipo quedara funcionando con la observación. "
   }
 ]
