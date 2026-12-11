@@ -1104,5 +1104,19 @@
     "MensajeError": "",
     "Modalidad": "Fluoroscopia",
     "TipoIncidente": "[\"❓ Otro\"]"
+  },
+  {
+    "AV": "AV-2026-12-0081",
+    "Activo": "1345644",
+    "Descripcion": "Puerta floja",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46367",
+    "Hora": "hora10:30",
+    "Lugar": "Torre Este",
+    "MensajeError": "",
+    "Modalidad": "TAC",
+    "TipoIncidente": "[\"❓ Otro\"]"
   }
 ]
