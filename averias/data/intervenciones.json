@@ -1198,5 +1198,21 @@
     "RequiereRepuestos": "Sí",
     "TipoMantenimiento": "Correctivo",
     "TrabajoRealizado": "Se realiza visita correctiva, en la cual se indica que el tubo presento un sonido fuerte\ncuando se realizo un paciente muy grueso. En el momento de la revision no se presenta un\nsonido fuerte. Se realiza el ajuste de tarjeta inversora y tubo de rayos x las cuales\nfueron superadas satisfactoriamente. Se observa que el tubo cuenta con cuenta con 45137\ncargas en foco fino y 18885 cargas en foco grueso. En este caso se intentara la solicitud del tubo por garantia por lo cual se solicitara el material: 03345209. Equipo quedara funcionando con la observación. "
+  },
+  {
+    "AV": "AV-2026-12-0082",
+    "DuracionHoras": "1",
+    "Empresa": "Siemens",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoFinalEquipo": "🟢 Operativo",
+    "FechaIntervencion": "46373",
+    "LugarIntervencion": "Torre Este",
+    "Modalidad": "TAC",
+    "Observaciones": "El equipo se encuentra operativo",
+    "RepuestosRequeridos": "tarjeta D400 - cantidad 1",
+    "RequiereNuevaIntervencion": "No",
+    "RequiereRepuestos": "Sí",
+    "TipoMantenimiento": "Correctivo",
+    "TrabajoRealizado": "Se realiza visita en sitio encontrando el equipo operativo.\nEl usuario indica que el problema se presentó el día de ayer solo una vez y ya luego\ncontinuó trabajando bien. Se hace revisión del log de errores y el problema está\nrelacionado con el diagnóstico ya hecho de la tarjeta D400 durante la visita del 28 de octubre del presente año. \nDicha tarjeta fue cotizada y está pendiente de compra por parte del hospital.\nEl equipo se encuentra operativo. "
   }
 ]
