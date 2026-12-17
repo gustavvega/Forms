@@ -1118,5 +1118,19 @@
     "MensajeError": "",
     "Modalidad": "TAC",
     "TipoIncidente": "[\"❓ Otro\"]"
+  },
+  {
+    "AV": "AV-2026-12-0082",
+    "Activo": "1345644",
+    "Descripcion": "Gantry apagado y no realiza el barrido. ",
+    "Equipo": "TAC Siemens 32 - SOMATOM Perspective",
+    "EstadoEquipo": "🟡 Operativo con limitaciones",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46372",
+    "Hora": "hora11pm ",
+    "Lugar": "Torre Este",
+    "MensajeError": "Service summary procedure ha fallado. No es posible la exploración. Intente otra vez prueba general o llame a servicio técnico ",
+    "Modalidad": "TAC",
+    "TipoIncidente": "[\"🩻 No permite realizar el estudio\"]"
   }
 ]
