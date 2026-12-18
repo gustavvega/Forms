@@ -1146,5 +1146,19 @@
     "MensajeError": "La base de datos de seguridad en el servidor no tiene una cuenta de equipo para la relación de confianza de esta estación de trabajo",
     "Modalidad": "Ortopantomografía",
     "TipoIncidente": "[\"🌐 Comunicación / PACS / Red\"]"
+  },
+  {
+    "AV": "AV-2026-12-0084",
+    "Activo": "1345664",
+    "Descripcion": "No deja ingresar al sistema ",
+    "Equipo": "Ortopantomógrafo - ProMax 2D",
+    "EstadoEquipo": "🟢 Operativo",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46373",
+    "Hora": "hora2:pm ",
+    "Lugar": "Torre Este",
+    "MensajeError": "La base de Datos de seguridad en el servidor no\nTiene una cuenta de\nEquipo para la relación de confianza de esta estación de trabajo ",
+    "Modalidad": "Ortopantomografía",
+    "TipoIncidente": "[\"❓ Otro\"]"
   }
 ]
