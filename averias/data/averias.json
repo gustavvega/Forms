@@ -1132,5 +1132,19 @@
     "MensajeError": "Service summary procedure ha fallado. No es posible la exploración. Intente otra vez prueba general o llame a servicio técnico ",
     "Modalidad": "TAC",
     "TipoIncidente": "[\"🩻 No permite realizar el estudio\"]"
+  },
+  {
+    "AV": "AV-2026-12-0083",
+    "Activo": "1345664",
+    "Descripcion": "No registra el usuario",
+    "Equipo": "Ortopantomógrafo - ProMax 2D",
+    "EstadoEquipo": "🟡 Operativo con limitaciones",
+    "EstadoGestion": "Enviado a Administración",
+    "Fecha": "46374",
+    "Hora": "hora7:00 am",
+    "Lugar": "Torre Este",
+    "MensajeError": "La base de datos de seguridad en el servidor no tiene una cuenta de equipo para la relación de confianza de esta estación de trabajo",
+    "Modalidad": "Ortopantomografía",
+    "TipoIncidente": "[\"🌐 Comunicación / PACS / Red\"]"
   }
 ]
